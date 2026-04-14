@@ -1,0 +1,13 @@
+{
+  "default": {
+    "paths": ["features/**/*.feature"],
+    "require": ["support/**/*.js", "step-definitions/**/*.js"],
+    "format": ["html:test-results/cucumber-report.html", "json:test-results/cucumber-report.json"],
+    "formatOptions": {
+      "html": {
+        "output": "test-results/cucumber-report.html"
+      }
+    },
+    "publishQuiet": true
+  }
+}
